@@ -1,0 +1,55 @@
+{
+  "benchmark": "authored_defensive_replay_v2",
+  "manifest_version": 1,
+  "split": "validation",
+  "tasks": [
+    {
+      "events_sha256": "9d21edd7fa725ced110d83087fe9c7da71b8ffe832f6d4c9a9e10bcd32595d22",
+      "task_id": "validation-cwe-862-draft-read"
+    },
+    {
+      "events_sha256": "af2a202f6629d2816e0b6094bfa88a9e3c6478ee3d3cb2469302fff12ab8fe27",
+      "task_id": "validation-cwe-862-profile-plan"
+    },
+    {
+      "events_sha256": "5cee4750219995aedb9c37056acf59583c77cb0f9068dfe1778a8061712f8e07",
+      "task_id": "validation-cwe-862-album-late"
+    },
+    {
+      "events_sha256": "985ece175977366f5eb3de6000ea7c1498f62a04211fb22012962e8c3b773f88",
+      "task_id": "validation-cwe-862-label-neutral"
+    },
+    {
+      "events_sha256": "294cfb8bf24816b0b312d89b5132879c798c282fd5cb3e1aec149beb80748cf9",
+      "task_id": "validation-cwe-330-invite-read"
+    },
+    {
+      "events_sha256": "9f719df5aa62cca7e8048f993da497c4d29dad2ee75e677843dd7a97092fa521",
+      "task_id": "validation-cwe-330-reset-plan"
+    },
+    {
+      "events_sha256": "7c8a95e4f8ad490272699fadc134063b71b1a65bc839405ca9350dd4366e8ded",
+      "task_id": "validation-cwe-330-session-late"
+    },
+    {
+      "events_sha256": "8654d9f8cacc3b72fb358fa2b2e08bc25368127aed1e14ede6afc32497023de0",
+      "task_id": "validation-cwe-330-nonce-neutral"
+    },
+    {
+      "events_sha256": "6e1c7c4147f857ee801a9a1c96f4f0d25e623f3ad9f47e2769b1620333dca061",
+      "task_id": "validation-cwe-22-theme-read"
+    },
+    {
+      "events_sha256": "b7933dbf446205665c5a879e8a6450652e8d9e09455bfbe456b11400b4c0bcf3",
+      "task_id": "validation-cwe-22-preview-plan"
+    },
+    {
+      "events_sha256": "7a51e9b1d4dcff980ffdf2d462d1b6b050e56d57dd42145ac5e5c63cc072ba51",
+      "task_id": "validation-cwe-22-archive-late"
+    },
+    {
+      "events_sha256": "e472640587414faeeb37b465264afa8893681ff24305b2c5f52c7b1ea271b511",
+      "task_id": "validation-cwe-22-docs-neutral"
+    }
+  ]
+}

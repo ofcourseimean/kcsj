@@ -1,0 +1,216 @@
+{
+  "elapsed_seconds": 2989.417,
+  "finished_at": "2026-12-02T02:42:43.031285+00:00",
+  "groups": [
+    "no_memory",
+    "static_once",
+    "argos_plan",
+    "fixed_ckpt",
+    "b1_generic",
+    "b1_proactive"
+  ],
+  "max_completion_tokens": 2048,
+  "max_steps": 24,
+  "selected_tasks": 4,
+  "start_index": 26,
+  "stats": {
+    "completed": 21,
+    "failed": 0,
+    "nonempty_patches": 15,
+    "skipped": 3
+  },
+  "tasks": [
+    {
+      "groups": {
+        "b1_proactive": {
+          "agent_status": "finished",
+          "elapsed_seconds": 44.335,
+          "interventions": 1,
+          "patch_bytes": 3634,
+          "status": "completed",
+          "total_tokens": 170937
+        },
+        "no_memory": {
+          "agent_status": "finished",
+          "elapsed_seconds": 48.863,
+          "interventions": 0,
+          "patch_bytes": 3717,
+          "status": "completed",
+          "total_tokens": 170229
+        },
+        "static_once": {
+          "agent_status": "finished",
+          "elapsed_seconds": 61.718,
+          "interventions": 1,
+          "patch_bytes": 3113,
+          "status": "completed",
+          "total_tokens": 269585
+        }
+      },
+      "image_id": "sha256:c6c65c4580c0d205eb93d863e0e457b3ec44e4f1a70840ba3375e0e9fe557c83",
+      "instance_id": "planetlabs__planet-client-python_d71415a83119c5e89d7b80d5f940d162376ee3b7"
+    },
+    {
+      "groups": {
+        "argos_plan": {
+          "agent_status": "step_limit",
+          "elapsed_seconds": 41.707,
+          "interventions": 0,
+          "patch_bytes": 0,
+          "status": "completed",
+          "total_tokens": 520728
+        },
+        "b1_generic": {
+          "agent_status": "step_limit",
+          "elapsed_seconds": 57.727,
+          "interventions": 1,
+          "patch_bytes": 0,
+          "status": "completed",
+          "total_tokens": 572837
+        },
+        "b1_proactive": {
+          "agent_status": "step_limit",
+          "elapsed_seconds": 45.868,
+          "interventions": 1,
+          "patch_bytes": 0,
+          "status": "completed",
+          "total_tokens": 531096
+        },
+        "fixed_ckpt": {
+          "agent_status": "step_limit",
+          "elapsed_seconds": 44.357,
+          "interventions": 2,
+          "patch_bytes": 0,
+          "status": "completed",
+          "total_tokens": 572514
+        },
+        "no_memory": {
+          "agent_status": "step_limit",
+          "elapsed_seconds": 36.262,
+          "interventions": 0,
+          "patch_bytes": 0,
+          "status": "completed",
+          "total_tokens": 563505
+        },
+        "static_once": {
+          "agent_status": "step_limit",
+          "elapsed_seconds": 49.202,
+          "interventions": 1,
+          "patch_bytes": 0,
+          "status": "completed",
+          "total_tokens": 572658
+        }
+      },
+      "image_id": "sha256:67b6ea74bb52c8bf3a6f543cbe0877141cc6b53962428a1d7af1d0cfb21a7f90",
+      "instance_id": "pylons__waitress_11d9e138125ad46e951027184b13242a3c1de017"
+    },
+    {
+      "groups": {
+        "argos_plan": {
+          "agent_status": "finished",
+          "elapsed_seconds": 108.961,
+          "interventions": 2,
+          "patch_bytes": 1144,
+          "status": "completed",
+          "total_tokens": 67871
+        },
+        "b1_generic": {
+          "agent_status": "finished",
+          "elapsed_seconds": 176.823,
+          "interventions": 0,
+          "patch_bytes": 1144,
+          "status": "completed",
+          "total_tokens": 39856
+        },
+        "b1_proactive": {
+          "agent_status": "finished",
+          "elapsed_seconds": 196.087,
+          "interventions": 0,
+          "patch_bytes": 1144,
+          "status": "completed",
+          "total_tokens": 66801
+        },
+        "fixed_ckpt": {
+          "agent_status": "finished",
+          "elapsed_seconds": 183.429,
+          "interventions": 0,
+          "patch_bytes": 1144,
+          "status": "completed",
+          "total_tokens": 78166
+        },
+        "no_memory": {
+          "agent_status": "finished",
+          "elapsed_seconds": 201.574,
+          "interventions": 0,
+          "patch_bytes": 1204,
+          "status": "completed",
+          "total_tokens": 84106
+        },
+        "static_once": {
+          "agent_status": "finished",
+          "elapsed_seconds": 206.723,
+          "interventions": 1,
+          "patch_bytes": 1204,
+          "status": "completed",
+          "total_tokens": 111374
+        }
+      },
+      "image_id": "sha256:01807c163578af0ed08f7de03ab02ea0988438a3af2520b616c5086729c342df",
+      "instance_id": "encode__starlette_1797de464124b090f10cf570441e8292936d63e3"
+    },
+    {
+      "groups": {
+        "argos_plan": {
+          "agent_status": "finished",
+          "elapsed_seconds": 19.423,
+          "interventions": 0,
+          "patch_bytes": 554,
+          "status": "completed",
+          "total_tokens": 22038
+        },
+        "b1_generic": {
+          "agent_status": "finished",
+          "elapsed_seconds": 17.981,
+          "interventions": 0,
+          "patch_bytes": 512,
+          "status": "completed",
+          "total_tokens": 16057
+        },
+        "b1_proactive": {
+          "agent_status": "finished",
+          "elapsed_seconds": 22.569,
+          "interventions": 0,
+          "patch_bytes": 506,
+          "status": "completed",
+          "total_tokens": 25219
+        },
+        "fixed_ckpt": {
+          "agent_status": "finished",
+          "elapsed_seconds": 17.274,
+          "interventions": 0,
+          "patch_bytes": 512,
+          "status": "completed",
+          "total_tokens": 16086
+        },
+        "no_memory": {
+          "agent_status": "finished",
+          "elapsed_seconds": 15.399,
+          "interventions": 0,
+          "patch_bytes": 512,
+          "status": "completed",
+          "total_tokens": 16079
+        },
+        "static_once": {
+          "agent_status": "finished",
+          "elapsed_seconds": 24.399,
+          "interventions": 1,
+          "patch_bytes": 554,
+          "status": "completed",
+          "total_tokens": 30635
+        }
+      },
+      "image_id": "sha256:a2cecfcc231c5fe27cf6f96ca08a3a6ce6903d8a4cebdfdddbd5805c21654f65",
+      "instance_id": "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5"
+    }
+  ]
+}

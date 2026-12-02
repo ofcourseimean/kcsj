@@ -1,0 +1,22 @@
+{
+  "document_checks": {
+    "verified": 132
+  },
+  "documents_expected": 132,
+  "documents_indexed": 132,
+  "raw_diff_bm25": {
+    "hit@1": 0.3333333333333333,
+    "hit@3": 0.6666666666666666,
+    "mrr": 0.48834506147938983,
+    "queries": 9
+  },
+  "records_sha256": "c379724d62068412674dd5301138d97ba16213fedbb6720691c673f1716dfffa",
+  "scope": "fixed defensive queries, identical verified document set for both BM25 indexes",
+  "status": "complete",
+  "structured_bm25": {
+    "hit@1": 0.6666666666666666,
+    "hit@3": 0.6666666666666666,
+    "mrr": 0.671875,
+    "queries": 9
+  }
+}

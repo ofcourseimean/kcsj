@@ -1,0 +1,39 @@
+{
+  "available_predictions": 168,
+  "complete_files": 0,
+  "expected_predictions": 180,
+  "groups": {
+    "argos_plan": {
+      "available": 28,
+      "expected": 30,
+      "nonempty_patches": 19
+    },
+    "b1_generic": {
+      "available": 28,
+      "expected": 30,
+      "nonempty_patches": 19
+    },
+    "b1_proactive": {
+      "available": 28,
+      "expected": 30,
+      "nonempty_patches": 19
+    },
+    "fixed_ckpt": {
+      "available": 28,
+      "expected": 30,
+      "nonempty_patches": 19
+    },
+    "no_memory": {
+      "available": 28,
+      "expected": 30,
+      "nonempty_patches": 19
+    },
+    "static_once": {
+      "available": 28,
+      "expected": 30,
+      "nonempty_patches": 17
+    }
+  },
+  "lock_sha256": "cf76649d3b6ff611aad29fafc3de58eb6baa3434ed92221de1515caf8c60bc17",
+  "scope": "existing_agent_exports"
+}

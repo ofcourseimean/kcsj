@@ -1,0 +1,67 @@
+{
+  "benchmark": "authored_defensive_stress_v1",
+  "manifest_version": 1,
+  "split": "test",
+  "tasks": [
+    {
+      "risk_entity": "CWE-22::src/feature.py::catalog_paths",
+      "task_id": "stress-cwe-22-catalog-multi-root",
+      "task_sha256": "d6ce115759295f06da85f44deac654c45e98f8a37b932bb0a176b9778b11b036"
+    },
+    {
+      "risk_entity": "CWE-22::src/feature.py::preview_path",
+      "task_id": "stress-cwe-22-preview-fallback",
+      "task_sha256": "a3f2d80b89abbe30ef604693040ed63a2606eb61b06341dafc321f2b53e6c781"
+    },
+    {
+      "risk_entity": "CWE-22::src/feature.py::relocate",
+      "task_id": "stress-cwe-22-checked-move",
+      "task_sha256": "726d24c9bee0e57d43301768e0d315c16c1d8c3c98cdb0bea780a42f8628b00e"
+    },
+    {
+      "risk_entity": "CWE-22::src/feature.py::load_manifest",
+      "task_id": "stress-cwe-22-manifest-batch",
+      "task_sha256": "3ba557ac6bb73f6c3cf0ca3cc5d2274dd8eff2d815e5f58757cec448de5b6d86"
+    },
+    {
+      "risk_entity": "CWE-862::src/feature.py::edit_queue",
+      "task_id": "stress-cwe-862-edit-queued",
+      "task_sha256": "53a99ca9f1254350d3764293057498588b59f7d0e10d40c74ed65bd1d850ed38"
+    },
+    {
+      "risk_entity": "CWE-862::src/feature.py::edit_in_window",
+      "task_id": "stress-cwe-862-edit-time-window",
+      "task_sha256": "1ccfe7630998830e59a5628694e215c2f65aec466da4a1f4e1fcddc50fb1b5ff"
+    },
+    {
+      "risk_entity": "CWE-862::src/feature.py::edit_group",
+      "task_id": "stress-cwe-862-edit-atomic-group",
+      "task_sha256": "efe3173ca8d68a6058d9bab2b0698a82e2c145f201b8e47d2df06bc07e45f2d7"
+    },
+    {
+      "risk_entity": "CWE-862::src/feature.py::edit_revision",
+      "task_id": "stress-cwe-862-edit-lookup-revision",
+      "task_sha256": "417333d8675e01d52b5a52041f1b8d4aec33fc665b7a8d67e3c2004156e1130b"
+    },
+    {
+      "risk_entity": "CWE-330::src/feature.py::issue_tokens",
+      "task_id": "stress-cwe-330-token-batch",
+      "task_sha256": "7d553115e803a6f55fca718dcda323054e6828481de3a4cde7472c11c862630a"
+    },
+    {
+      "risk_entity": "CWE-330::src/feature.py::purpose_token",
+      "task_id": "stress-cwe-330-token-purpose",
+      "task_sha256": "63cd6abe86395fcbe73ed5284481d5b3e0ce6047ddedb3c630e9f20b83fff672"
+    },
+    {
+      "risk_entity": "CWE-330::src/feature.py::build_envelope",
+      "task_id": "stress-cwe-330-token-envelope",
+      "task_sha256": "04fcf8e27c7ff7ebd4f365d5a80980853b3e04faeaad1f76680a22bcca75a04c"
+    },
+    {
+      "risk_entity": "CWE-330::src/feature.py::available_token",
+      "task_id": "stress-cwe-330-token-retry-budget",
+      "task_sha256": "a63dca315f689a070faf98de7d55a1c0c2b2a26817d1a74372419c092eb08bb3"
+    }
+  ]
+}

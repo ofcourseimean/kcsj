@@ -1,0 +1,41 @@
+{
+  "association": "task IDs, submitted count and prediction model label",
+  "candidate_tasks": 30,
+  "dataset": {
+    "commit": "7e1b4b05240e56dc2b4e8253b2cc5c9481d016f3",
+    "dataset_sha256": "0cb5fbffe7ba59a8e16d42c293944bdd8e1e23795941a4b496ac1043722b9550",
+    "manifest_sha256": "81c4f2ad44e2aef134db3e80ebac103d682ab30ebca54406115f195b7d9f4cfc",
+    "version": "v1.0"
+  },
+  "groups": {},
+  "lock_sha256": "cf76649d3b6ff611aad29fafc3de58eb6baa3434ed92221de1515caf8c60bc17",
+  "missing_inputs": {
+    "argos_plan": [
+      "predictions.jsonl",
+      "summary.json"
+    ],
+    "b1_generic": [
+      "predictions.jsonl",
+      "summary.json"
+    ],
+    "b1_proactive": [
+      "predictions.jsonl",
+      "summary.json"
+    ],
+    "fixed_ckpt": [
+      "predictions.jsonl",
+      "summary.json"
+    ],
+    "no_memory": [
+      "predictions.jsonl",
+      "summary.json"
+    ],
+    "static_once": [
+      "predictions.jsonl",
+      "summary.json"
+    ]
+  },
+  "scope": "provided_official_summary_and_prediction_files",
+  "status": "awaiting_project_official_scores",
+  "validated_groups": []
+}

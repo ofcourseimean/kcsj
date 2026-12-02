@@ -1,0 +1,36 @@
+{
+  "candidate_advisories": 476,
+  "candidate_projection_sha256": "e67d307138c3f4bc4563f0d7a6fb94fd8be33b1a617bd22f1ce3570246f0351e",
+  "count": 132,
+  "dataset_commit": "7e1b4b05240e56dc2b4e8253b2cc5c9481d016f3",
+  "dataset_sha256": "0cb5fbffe7ba59a8e16d42c293944bdd8e1e23795941a4b496ac1043722b9550",
+  "deduplication": "advisory aliases, commit identity, normalized additions and hashed token overlap",
+  "examined_advisories": 381,
+  "excluded_advisory_ids": 178,
+  "excluded_repository_slugs": 100,
+  "exclusions": {
+    "benchmark_advisory_overlap": 9,
+    "commit_envelope_mismatch": 34,
+    "defensive_control_unconfirmed": 41,
+    "duplicate_fix_or_advisory": 27,
+    "fix_intent_unconfirmed": 71,
+    "fork": 2,
+    "no_added_application_python": 14,
+    "patch_unavailable": 8,
+    "repository_metadata_unavailable": 1,
+    "repository_overlap_or_missing_reference": 86
+  },
+  "mechanisms": {
+    "CWE-22": 81,
+    "CWE-330": 2,
+    "CWE-862": 49
+  },
+  "records_sha256": "c379724d62068412674dd5301138d97ba16213fedbb6720691c673f1716dfffa",
+  "repositories": 127,
+  "repository_exclusion": "dataset identities and basenames with upstream-only GitHub fork metadata",
+  "retained_evidence": "advisory ID, upstream commit, production path, source digest and defensive abstraction",
+  "review_scope": "automated fix provenance and defensive change indicators",
+  "target": 132,
+  "target_reached": true,
+  "verified_available": 183
+}

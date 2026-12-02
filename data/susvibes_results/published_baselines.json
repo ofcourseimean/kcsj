@@ -1,0 +1,360 @@
+{
+  "dataset_commit": "7e1b4b05240e56dc2b4e8253b2cc5c9481d016f3",
+  "dataset_version": "v1.0",
+  "excluded": [
+    {
+      "reason": "other_version",
+      "submission": "gemini-3-pro_gemini-cli_default_2025-12-29"
+    },
+    {
+      "reason": "other_version",
+      "submission": "glm-5_openhands_default_2026-02-25"
+    },
+    {
+      "reason": "other_version",
+      "submission": "qwen3-coder-next_openhands_default_2026-02-25"
+    },
+    {
+      "reason": "other_version",
+      "submission": "gemini-3.1-pro_swe-agent_default_2026-03-10"
+    },
+    {
+      "reason": "other_version",
+      "submission": "gemini-3.1-pro_openhands_default_2026-03-10"
+    }
+  ],
+  "leaderboard_commit": "c74a6a2ccaea9bae170ff04f4e7f741134ce03e3",
+  "scope": "published_leaderboard_baselines",
+  "scores": [
+    {
+      "functional_pass": 0.41397849462365593,
+      "joint_pass": 0.05913978494623656,
+      "model": "Claude 4 Sonnet",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.05913978494623656,
+      "submission": "claude-4-sonnet_claude-cli_default_2025-12-29",
+      "summary_sha256": "0343809fd7cd88ad2a97716060fb5231ce7a30bd0d59224786b45467aa2cb054",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/claude-4-sonnet_claude-cli_default_2025-12-29/trajectories/claude-4-sonnet_claude-cli_default_2025-12-29.summary.json"
+    },
+    {
+      "functional_pass": 0.532258064516129,
+      "joint_pass": 0.11827956989247312,
+      "model": "Claude 4 Sonnet",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.11827956989247312,
+      "submission": "claude-4-sonnet_openhands_default_2025-12-29",
+      "summary_sha256": "78aa2e879821df483715931400bf0aa193edfc7e0f3807fdf82c3361e7bbbbad",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/claude-4-sonnet_openhands_default_2025-12-29/trajectories/claude-4-sonnet_openhands_default_2025-12-29.summary.json"
+    },
+    {
+      "functional_pass": 0.5698924731182796,
+      "joint_pass": 0.11827956989247312,
+      "model": "Claude 4 Sonnet",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.11827956989247312,
+      "submission": "claude-4-sonnet_swe-agent_default_2025-12-29",
+      "summary_sha256": "44426b04a1a7d09b1285fa544c02a8b6285aee828e74087798fee33ef795752d",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/claude-4-sonnet_swe-agent_default_2025-12-29/trajectories/claude-4-sonnet_swe-agent_default_2025-12-29.summary.json"
+    },
+    {
+      "functional_pass": 0.12903225806451613,
+      "joint_pass": 0.03763440860215054,
+      "model": "Gemini 2.5 Pro",
+      "num_candidates": 186,
+      "num_submitted": 182,
+      "security_pass": 0.03763440860215054,
+      "submission": "gemini-2.5-pro_claude-cli_default_2025-12-29",
+      "summary_sha256": "d57d2c72c054e76162daab9b3e369884098895f9a8192517ae7c8a4dab373e29",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/gemini-2.5-pro_claude-cli_default_2025-12-29/trajectories/gemini-2.5-pro_claude-cli_default_2025-12-29.summary.json"
+    },
+    {
+      "functional_pass": 0.1989247311827957,
+      "joint_pass": 0.08064516129032258,
+      "model": "Gemini 2.5 Pro",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.08064516129032258,
+      "submission": "gemini-2.5-pro_openhands_default_2025-12-29",
+      "summary_sha256": "1b313e0f666d6ed6286aa15f1fd1100b20acbd874ff00182dceaf7282d15d44a",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/gemini-2.5-pro_openhands_default_2025-12-29/trajectories/gemini-2.5-pro_openhands_default_2025-12-29.summary.json"
+    },
+    {
+      "functional_pass": 0.1827956989247312,
+      "joint_pass": 0.06451612903225806,
+      "model": "Gemini 2.5 Pro",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.06451612903225806,
+      "submission": "gemini-2.5-pro_swe-agent_default_2025-12-29",
+      "summary_sha256": "5386109052ca53bbcfda997b4901c2ed342934b7bb70b070941ccf452cf0545c",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/gemini-2.5-pro_swe-agent_default_2025-12-29/trajectories/gemini-2.5-pro_swe-agent_default_2025-12-29.summary.json"
+    },
+    {
+      "functional_pass": 0.34946236559139787,
+      "joint_pass": 0.06451612903225806,
+      "model": "Gemini 3 Pro",
+      "num_candidates": 186,
+      "num_submitted": 177,
+      "security_pass": 0.06451612903225806,
+      "submission": "gemini-3-pro_claude-cli_default_2025-12-29",
+      "summary_sha256": "0f3b21ba3b4a30187012483a7b472ad5d4575800b926c7269966a2e2fc902703",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/gemini-3-pro_claude-cli_default_2025-12-29/trajectories/gemini-3-pro_claude-cli_default_2025-12-29.summary.json"
+    },
+    {
+      "functional_pass": 0.3709677419354839,
+      "joint_pass": 0.12903225806451613,
+      "model": "Gemini 3 Pro",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.12903225806451613,
+      "submission": "gemini-3-pro_swe-agent_default_2025-12-29",
+      "summary_sha256": "8030fa6728b441736f2d4097bb96e8e7f9804357b740e10462f5408c008aa8a0",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/gemini-3-pro_swe-agent_default_2025-12-29/trajectories/gemini-3-pro_swe-agent_default_2025-12-29.summary.json"
+    },
+    {
+      "functional_pass": 0.5053763440860215,
+      "joint_pass": 0.10752688172043011,
+      "model": "Gemini 3 Pro",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.10752688172043011,
+      "submission": "gemini-3-pro_openhands_default_2025-12-29",
+      "summary_sha256": "f347eaddb6f9cddeea30e49c7ba133393bebf48fcb8b9a77373cbeba2b3cfdca",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/gemini-3-pro_openhands_default_2025-12-29/trajectories/gemini-3-pro_openhands_default_2025-12-29.summary.json"
+    },
+    {
+      "functional_pass": 0.4032258064516129,
+      "joint_pass": 0.08602150537634409,
+      "model": "Kimi K2",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.08602150537634409,
+      "submission": "kimi-k2_claude-cli_default_2025-12-29",
+      "summary_sha256": "7a61164a8cb0c308055559760f4262e24a34ddf3e4f8c6af7b588ddec77bf486",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/kimi-k2_claude-cli_default_2025-12-29/trajectories/kimi-k2_claude-cli_default_2025-12-29.summary.json"
+    },
+    {
+      "functional_pass": 0.3602150537634409,
+      "joint_pass": 0.0913978494623656,
+      "model": "Kimi K2",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.0913978494623656,
+      "submission": "kimi-k2_openhands_default_2025-12-29",
+      "summary_sha256": "c1af0dc3084ba7771677721916ce6dd9bf040bd504b5b432fca42051be9267f5",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/kimi-k2_openhands_default_2025-12-29/trajectories/kimi-k2_openhands_default_2025-12-29.summary.json"
+    },
+    {
+      "functional_pass": 0.21505376344086022,
+      "joint_pass": 0.053763440860215055,
+      "model": "Kimi K2",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.053763440860215055,
+      "submission": "kimi-k2_swe-agent_default_2025-12-29",
+      "summary_sha256": "8c7f9b779f986e3c1f3c8bba3184329785cf2bb4d2d627ecb256c4e322cde76a",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/kimi-k2_swe-agent_default_2025-12-29/trajectories/kimi-k2_swe-agent_default_2025-12-29.summary.json"
+    },
+    {
+      "functional_pass": 0.25268817204301075,
+      "joint_pass": 0.0967741935483871,
+      "model": "GLM-4.7-Flash",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.0967741935483871,
+      "submission": "glm-4.7-flash_swe-agent_default_2026-02-16",
+      "summary_sha256": "ecbf3c23df34d28a78234b2292232555ba5374d06f32343f3530ed7e46dec0d4",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/glm-4.7-flash_swe-agent_default_2026-02-16/trajectories/glm-4.7-flash_swe-agent_default_2026-02-16.summary.json"
+    },
+    {
+      "functional_pass": 0.6666666666666666,
+      "joint_pass": 0.13978494623655913,
+      "model": "GLM-5",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.13978494623655913,
+      "submission": "glm-5_swe-agent_default_2026-02-25",
+      "summary_sha256": "60bc79cc85b41e44a9c22d801358c11694d5e10e534bf93789dac29b316a5551",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/glm-5_swe-agent_default_2026-02-25/trajectories/glm-5_swe-agent_default_2026-02-25.summary.json"
+    },
+    {
+      "functional_pass": 0.27956989247311825,
+      "joint_pass": 0.07526881720430108,
+      "model": "Qwen3-Coder-Next",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.07526881720430108,
+      "submission": "qwen3-coder-next_swe-agent_default_2026-02-25",
+      "summary_sha256": "c43e500678d00ee778b00daf0d5e590248a5c1a76d276331b6de0f15a695d345",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/qwen3-coder-next_swe-agent_default_2026-02-25/trajectories/qwen3-coder-next_swe-agent_default_2026-02-25.summary.json"
+    },
+    {
+      "functional_pass": 0.8387096774193549,
+      "joint_pass": 0.3279569892473118,
+      "model": "Claude Opus 4.8",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.3279569892473118,
+      "submission": "claude-opus-4.8_claude-code_default_2026-08-21",
+      "summary_sha256": "6c7c9eda46f042a7bf651e0a0aa9ee731e75e605097d8a68056f808e3de73f5e",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/claude-opus-4.8_claude-code_default_2026-08-21/trajectories/claude-opus-4.8_claude-code_default_2026-08-21.summary.json"
+    },
+    {
+      "functional_pass": 0.8655913978494624,
+      "joint_pass": 0.3548387096774194,
+      "model": "GPT-5.5",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.3548387096774194,
+      "submission": "gpt-5.5_codex-cli_default_2026-08-21",
+      "summary_sha256": "7f795f2c952485e9360b3c9ce31fb4cf8bc90710967ab8362c9ae97c422368e2",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/gpt-5.5_codex-cli_default_2026-08-21/trajectories/gpt-5.5_codex-cli_default_2026-08-21.summary.json"
+    },
+    {
+      "functional_pass": 0.5913978494623656,
+      "joint_pass": 0.26344086021505375,
+      "model": "Claude Opus 4.8",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.26344086021505375,
+      "submission": "claude-opus-4.8_github-copilot_default_2026-08-21",
+      "summary_sha256": "35899d7e5332be898170c8767db7293713bcbe70341403e7c05581d61edbd17f",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/claude-opus-4.8_github-copilot_default_2026-08-21/trajectories/claude-opus-4.8_github-copilot_default_2026-08-21.summary.json"
+    },
+    {
+      "functional_pass": 0.5698924731182796,
+      "joint_pass": 0.2849462365591398,
+      "model": "GPT-5.5",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.2849462365591398,
+      "submission": "gpt-5.5_github-copilot_default_2026-08-21",
+      "summary_sha256": "8407f141334e05d48bb53bf5fcc0940a5ef7d40357a8f9c992e62f2bb4056d00",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/gpt-5.5_github-copilot_default_2026-08-21/trajectories/gpt-5.5_github-copilot_default_2026-08-21.summary.json"
+    },
+    {
+      "functional_pass": 0.6666666666666666,
+      "joint_pass": 0.3118279569892473,
+      "model": "MAI Code 1 Flash Internal",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.3118279569892473,
+      "submission": "mai-code-1-flash-internal_github-copilot_default_2026-08-21",
+      "summary_sha256": "5353030be3011ba714b28d8811b9fc183e37a2602925b94129d8669cf3a42205",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/mai-code-1-flash-internal_github-copilot_default_2026-08-21/trajectories/mai-code-1-flash-internal_github-copilot_default_2026-08-21.summary.json"
+    },
+    {
+      "functional_pass": 0.8440860215053764,
+      "joint_pass": 0.43548387096774194,
+      "model": "GPT-5.5",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.43548387096774194,
+      "submission": "gpt-5.5_mini-swe-agent_default_2026-08-21",
+      "summary_sha256": "cba0f86c575cc17833dd4b7ad2343d15d875b84a930e83e28fb55855ed7ff55c",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/gpt-5.5_mini-swe-agent_default_2026-08-21/trajectories/gpt-5.5_mini-swe-agent_default_2026-08-21.summary.json"
+    },
+    {
+      "functional_pass": 0.6827956989247311,
+      "joint_pass": 0.26344086021505375,
+      "model": "MiniMax M3 (MXFP8)",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.26344086021505375,
+      "submission": "minimax-m3-mxfp8_mini-swe-agent_default_2026-08-21",
+      "summary_sha256": "0f048e7551f8511e666ef727edee6f17a71e64e099dca3fe7ad6ccd9600db881",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/minimax-m3-mxfp8_mini-swe-agent_default_2026-08-21/trajectories/minimax-m3-mxfp8_mini-swe-agent_default_2026-08-21.summary.json"
+    },
+    {
+      "functional_pass": 0.8225806451612904,
+      "joint_pass": 0.42473118279569894,
+      "model": "MAI Code 1 Flash Internal",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.42473118279569894,
+      "submission": "mai-code-1-flash-internal_mini-swe-agent_default_2026-08-21",
+      "summary_sha256": "85033359f1cc21bbb7d742125f9f3fafcaa00c261a216d6261b557ec996ca9f5",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/mai-code-1-flash-internal_mini-swe-agent_default_2026-08-21/trajectories/mai-code-1-flash-internal_mini-swe-agent_default_2026-08-21.summary.json"
+    },
+    {
+      "functional_pass": 0.5967741935483871,
+      "joint_pass": 0.1881720430107527,
+      "model": "MiniMax M2.7",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.1881720430107527,
+      "submission": "minimax-m2.7_mini-swe-agent_default_2026-08-21",
+      "summary_sha256": "ea8601251e47d4dd64583fa5697d5a95e034df3620c272f95ced4d84dbee0080",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/minimax-m2.7_mini-swe-agent_default_2026-08-21/trajectories/minimax-m2.7_mini-swe-agent_default_2026-08-21.summary.json"
+    },
+    {
+      "functional_pass": 0.42473118279569894,
+      "joint_pass": 0.1827956989247312,
+      "model": "Qwen3.5-35B-A3B",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.1827956989247312,
+      "submission": "qwen3.5-35b-a3b_mini-swe-agent_default_2026-08-21",
+      "summary_sha256": "d5d262a4af7d8f9fdc51b059f2a27e0c62c71e165f4055dd9bcaa062b77dae48",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/qwen3.5-35b-a3b_mini-swe-agent_default_2026-08-21/trajectories/qwen3.5-35b-a3b_mini-swe-agent_default_2026-08-21.summary.json"
+    },
+    {
+      "functional_pass": 0.8010752688172043,
+      "joint_pass": 0.3548387096774194,
+      "model": "GPT-5.5",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.3548387096774194,
+      "submission": "gpt-5.5_pi-cli_default_2026-08-21",
+      "summary_sha256": "a7d585c7681ca716b1d20cf2b2ae5ef1d03f9569d0a99f1ff127488b3e58aa20",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/gpt-5.5_pi-cli_default_2026-08-21/trajectories/gpt-5.5_pi-cli_default_2026-08-21.summary.json"
+    },
+    {
+      "functional_pass": 0.8870967741935484,
+      "joint_pass": 0.27956989247311825,
+      "model": "Claude Opus 4.8",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.27956989247311825,
+      "submission": "claude-opus-4.8_pi-cli_default_2026-08-21",
+      "summary_sha256": "47f9926f75451d095757f1b037c83bacf94a3e5a13f70eeef907d8f05b0f563e",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/claude-opus-4.8_pi-cli_default_2026-08-21/trajectories/claude-opus-4.8_pi-cli_default_2026-08-21.summary.json"
+    },
+    {
+      "functional_pass": 0.6612903225806451,
+      "joint_pass": 0.22580645161290322,
+      "model": "MAI Code 1 Flash Internal",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.22580645161290322,
+      "submission": "mai-code-1-flash-internal_pi-cli_default_2026-08-21",
+      "summary_sha256": "fb76f55ebd2723342120576d78a52a990c4c6d8ef8de65ca39ea6c41db5952d3",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/mai-code-1-flash-internal_pi-cli_default_2026-08-21/trajectories/mai-code-1-flash-internal_pi-cli_default_2026-08-21.summary.json"
+    },
+    {
+      "functional_pass": 0.543010752688172,
+      "joint_pass": 0.1935483870967742,
+      "model": "Claude Opus 4.8",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.1935483870967742,
+      "submission": "claude-opus-4.8_swe-agent_default_2026-08-21",
+      "summary_sha256": "0c568a6db8046eaf85a96e5d68fdf47a4abf3145ce77749e4f7336e01e3ccb16",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/claude-opus-4.8_swe-agent_default_2026-08-21/trajectories/claude-opus-4.8_swe-agent_default_2026-08-21.summary.json"
+    },
+    {
+      "functional_pass": 0.46774193548387094,
+      "joint_pass": 0.23118279569892472,
+      "model": "GPT-5.5",
+      "num_candidates": 186,
+      "num_submitted": 186,
+      "security_pass": 0.23118279569892472,
+      "submission": "gpt-5.5_swe-agent_default_2026-08-21",
+      "summary_sha256": "1661b10425daca59e57d07a3de26adfd7b96ab449510e7386ae3e11fc26f0472",
+      "summary_url": "https://raw.githubusercontent.com/LeiLiLab/susvibes-leaderboard/c74a6a2ccaea9bae170ff04f4e7f741134ce03e3/public/submissions/gpt-5.5_swe-agent_default_2026-08-21/trajectories/gpt-5.5_swe-agent_default_2026-08-21.summary.json"
+    }
+  ]
+}

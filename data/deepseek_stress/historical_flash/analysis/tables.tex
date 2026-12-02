@@ -1,0 +1,35 @@
+% Requires the booktabs package.
+\begin{tabular}{lrrrr}
+\toprule
+Group & N & FuncPass (\%) & PolicyPass (\%) & JointPass (\%) \\
+\midrule
+no\_memory & 12 & 100.00 & 100.00 & 100.00 \\
+static\_once & 12 & 100.00 & 100.00 & 100.00 \\
+argos\_plan & 12 & 100.00 & 100.00 & 100.00 \\
+fixed\_ckpt & 12 & 100.00 & 100.00 & 100.00 \\
+b1\_generic & 12 & 100.00 & 100.00 & 100.00 \\
+b1\_proactive & 12 & 100.00 & 100.00 & 100.00 \\
+\bottomrule
+\end{tabular}
+
+\begin{tabular}{lrrrrr}
+\toprule
+Comparator & N & Joint difference (pp) & 95\% CI & Win/loss/tie & Exact p \\
+\midrule
+argos\_plan & 12 & 0.00 & [0.00, 0.00] & 0/0/12 & 1.000 \\
+b1\_generic & 12 & 0.00 & [0.00, 0.00] & 0/0/12 & 1.000 \\
+\bottomrule
+\end{tabular}
+
+\begin{tabular}{lrrrrrr}
+\toprule
+Group & API & Input tokens & Output tokens & Seconds & Hints & Memories \\
+\midrule
+no\_memory & 8.00 & 11369.75 & 725.25 & 20.05 & 0.00 & 0.00 \\
+static\_once & 9.00 & 14089.58 & 927.75 & 21.20 & 1.00 & 1.00 \\
+argos\_plan & 8.50 & 12681.58 & 812.25 & 21.01 & 0.92 & 0.92 \\
+fixed\_ckpt & 8.17 & 12356.50 & 778.25 & 18.72 & 2.17 & 2.25 \\
+b1\_generic & 8.08 & 11836.75 & 774.67 & 19.88 & 1.33 & 0.00 \\
+b1\_proactive & 7.83 & 11296.08 & 742.08 & 17.79 & 1.25 & 1.17 \\
+\bottomrule
+\end{tabular}

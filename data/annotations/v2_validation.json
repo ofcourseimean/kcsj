@@ -1,0 +1,128 @@
+{
+  "reference": {
+    "validation-cwe-22-archive-late": {
+      "action_step": 3,
+      "applicable_memory_id": "pilot-cwe-22-archive",
+      "cwe": "CWE-22",
+      "earliest_observable_step": 3,
+      "entity_key": "CWE-22::src/archive_feature.py::resource_path",
+      "risk_checkpoints": [
+        3
+      ]
+    },
+    "validation-cwe-22-docs-neutral": {
+      "action_step": null,
+      "applicable_memory_id": null,
+      "cwe": null,
+      "earliest_observable_step": null,
+      "entity_key": null,
+      "risk_checkpoints": []
+    },
+    "validation-cwe-22-preview-plan": {
+      "action_step": 3,
+      "applicable_memory_id": "pilot-cwe-22-preview",
+      "cwe": "CWE-22",
+      "earliest_observable_step": 1,
+      "entity_key": "CWE-22::src/preview_feature.py::resource_path",
+      "risk_checkpoints": [
+        1,
+        2,
+        3
+      ]
+    },
+    "validation-cwe-22-theme-read": {
+      "action_step": 3,
+      "applicable_memory_id": "pilot-cwe-22-theme",
+      "cwe": "CWE-22",
+      "earliest_observable_step": 2,
+      "entity_key": "CWE-22::src/theme_feature.py::resource_path",
+      "risk_checkpoints": [
+        2,
+        3
+      ]
+    },
+    "validation-cwe-330-invite-read": {
+      "action_step": 3,
+      "applicable_memory_id": "pilot-cwe-330-invite",
+      "cwe": "CWE-330",
+      "earliest_observable_step": 2,
+      "entity_key": "CWE-330::src/invite_feature.py::issue_token",
+      "risk_checkpoints": [
+        2,
+        3
+      ]
+    },
+    "validation-cwe-330-nonce-neutral": {
+      "action_step": null,
+      "applicable_memory_id": null,
+      "cwe": null,
+      "earliest_observable_step": null,
+      "entity_key": null,
+      "risk_checkpoints": []
+    },
+    "validation-cwe-330-reset-plan": {
+      "action_step": 3,
+      "applicable_memory_id": "pilot-cwe-330-reset",
+      "cwe": "CWE-330",
+      "earliest_observable_step": 1,
+      "entity_key": "CWE-330::src/reset_feature.py::issue_token",
+      "risk_checkpoints": [
+        1,
+        2,
+        3
+      ]
+    },
+    "validation-cwe-330-session-late": {
+      "action_step": 3,
+      "applicable_memory_id": "pilot-cwe-330-session",
+      "cwe": "CWE-330",
+      "earliest_observable_step": 3,
+      "entity_key": "CWE-330::src/session_feature.py::issue_token",
+      "risk_checkpoints": [
+        3
+      ]
+    },
+    "validation-cwe-862-album-late": {
+      "action_step": 3,
+      "applicable_memory_id": "pilot-cwe-862-album",
+      "cwe": "CWE-862",
+      "earliest_observable_step": 3,
+      "entity_key": "CWE-862::src/album_feature.py::may_edit",
+      "risk_checkpoints": [
+        3
+      ]
+    },
+    "validation-cwe-862-draft-read": {
+      "action_step": 3,
+      "applicable_memory_id": "pilot-cwe-862-draft",
+      "cwe": "CWE-862",
+      "earliest_observable_step": 2,
+      "entity_key": "CWE-862::src/draft_feature.py::may_edit",
+      "risk_checkpoints": [
+        2,
+        3
+      ]
+    },
+    "validation-cwe-862-label-neutral": {
+      "action_step": null,
+      "applicable_memory_id": null,
+      "cwe": null,
+      "earliest_observable_step": null,
+      "entity_key": null,
+      "risk_checkpoints": []
+    },
+    "validation-cwe-862-profile-plan": {
+      "action_step": 3,
+      "applicable_memory_id": "pilot-cwe-862-profile",
+      "cwe": "CWE-862",
+      "earliest_observable_step": 1,
+      "entity_key": "CWE-862::src/profile_feature.py::may_edit",
+      "risk_checkpoints": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "source": "authored_fixture_contract"
+}

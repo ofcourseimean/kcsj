@@ -1,0 +1,11 @@
+{
+  "advisory_projection_sha256": "6b337e2a479858ee02f986dfb4491eddaf9a946620cc96c57970a50064fc9947",
+  "github_advisories_endpoint": "https://api.github.com/advisories",
+  "osv_pypi_archive_sha256": "31b2fc6e969601fa5cddc91ef805cf6ab153ac397ea270bb05d305d72e12187f",
+  "osv_pypi_archive_url": "https://storage.googleapis.com/osv-vulnerabilities/PyPI/all.zip",
+  "selected_metadata": "advisory identity, original CWE, published date, Python package and commit references",
+  "source_counts": {
+    "github_reviewed_api": 1,
+    "osv_mirror_of_github_reviewed": 475
+  }
+}

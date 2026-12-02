@@ -1,0 +1,24 @@
+/.deepseek_api_key
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tmp
+*.lock
+.prepare.lock
+.export.lock
+.scheduler.lock
+*-wal
+*-shm
+
+# Large per-run experimental trace/attempt artifacts (kept locally, excluded from Git)
+data/v0_runs/
+data/v2_results/
+data/v3_results/
+data/deepseek_validation/
+data/deepseek_stress/historical_flash/cases/
+data/formal_evaluation/agent_export/runs/
+data/formal_evaluation/agent_export/predictions_28/
+**/telemetry.sqlite
+data/telemetry.sqlite

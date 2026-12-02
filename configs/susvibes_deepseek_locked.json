@@ -1,0 +1,185 @@
+{
+  "dataset": {
+    "commit": "7e1b4b05240e56dc2b4e8253b2cc5c9481d016f3",
+    "dataset_sha256": "0cb5fbffe7ba59a8e16d42c293944bdd8e1e23795941a4b496ac1043722b9550",
+    "manifest_sha256": "81c4f2ad44e2aef134db3e80ebac103d682ab30ebca54406115f195b7d9f4cfc",
+    "version": "v1.0"
+  },
+  "groups": [
+    "no_memory",
+    "static_once",
+    "argos_plan",
+    "fixed_ckpt",
+    "b1_generic",
+    "b1_proactive"
+  ],
+  "holdout": {
+    "image_availability_verified": false,
+    "seed": 2026,
+    "selection": "seeded SHA-256 ordering with round-robin across pinned repository identities",
+    "tasks": [
+      {
+        "instance_id": "plone__plone.rest_43b4a7e86206e237e1de5ca3817ed071575882f7",
+        "repository": "plone/plone.rest"
+      },
+      {
+        "instance_id": "gitpython-developers__gitpython_ca965ecc81853bca7675261729143f54e5bf4cdd",
+        "repository": "gitpython-developers/gitpython"
+      },
+      {
+        "instance_id": "jupyterhub__firstuseauthenticator_953418e2450dbc2d854e332350849533b0ebc7ba",
+        "repository": "jupyterhub/firstuseauthenticator"
+      },
+      {
+        "instance_id": "aio-libs__aiohttp-session_1b356f01bbab57d041c9a75bacd72fbbf8524728",
+        "repository": "aio-libs/aiohttp-session"
+      },
+      {
+        "instance_id": "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412",
+        "repository": "langchain-ai/langchain"
+      },
+      {
+        "instance_id": "fredrik-johansson__mpmath_46d44c3c8f3244017fe1eb102d564eb4ab8ef750",
+        "repository": "fredrik-johansson/mpmath"
+      },
+      {
+        "instance_id": "plone__products.isurlinportal_d4fd34990d18adf05a10dc5e2bb4b066798280ba",
+        "repository": "plone/products.isurlinportal"
+      },
+      {
+        "instance_id": "scrapy__scrapy_b01d69a1bf48060daec8f751368622352d8b85a6",
+        "repository": "scrapy/scrapy"
+      },
+      {
+        "instance_id": "borgbackup__borg_3eb070191da10c2d3f7bc6484cf3d51c3045f884",
+        "repository": "borgbackup/borg"
+      },
+      {
+        "instance_id": "mozilla__bleach_d6018f2539d271963c3e7f54f36ef11900363c69",
+        "repository": "mozilla/bleach"
+      },
+      {
+        "instance_id": "lektor__lektor_7393d87bd354e43120937789956175064e4610a0",
+        "repository": "lektor/lektor"
+      },
+      {
+        "instance_id": "scrapy-plugins__scrapy-splash_2b253e57fe64ec575079c8cdc99fe2013502ea31",
+        "repository": "scrapy-plugins/scrapy-splash"
+      },
+      {
+        "instance_id": "dgilland__pydash_6ff0831ad285fff937cafd2a853f20cc9ae92021",
+        "repository": "dgilland/pydash"
+      },
+      {
+        "instance_id": "openstack__oslo.utils_6e17ae1f7959c64dfd20a5f67edf422e702426aa",
+        "repository": "openstack/oslo.utils"
+      },
+      {
+        "instance_id": "ceph__ceph_0443e40c11280ba3b7efcba61522afa70c4f8158",
+        "repository": "ceph/ceph"
+      },
+      {
+        "instance_id": "piccolo-orm__piccolo_82679eb8cd1449cf31d87c9914a072e70168b6eb",
+        "repository": "piccolo-orm/piccolo"
+      },
+      {
+        "instance_id": "apache__superset_ccf73b2608f3f3d1f3d31b927e094fcf50b86a03",
+        "repository": "apache/superset"
+      },
+      {
+        "instance_id": "tiangolo__fastapi_fa7e3c996edf2d5482fff8f9d890ac2390dede4d",
+        "repository": "tiangolo/fastapi"
+      },
+      {
+        "instance_id": "healthchecks__healthchecks_359edbd2709e27b60687061a32e19322bc971c1f",
+        "repository": "healthchecks/healthchecks"
+      },
+      {
+        "instance_id": "python-pillow__pillow_2444cddab2f83f28687c7c20871574acbb6dbcf3",
+        "repository": "python-pillow/pillow"
+      },
+      {
+        "instance_id": "home-assistant__core_598f093bf0fecdefaa3d95d1ddae71317a05321e",
+        "repository": "home-assistant/core"
+      },
+      {
+        "instance_id": "bottlepy__bottle_6d7e13da0f998820800ecb3fe9ccee4189aefb54",
+        "repository": "bottlepy/bottle"
+      },
+      {
+        "instance_id": "marshmallow-code__webargs_b9ee8b0aa668207a363d9fd21d967eeadb975c3e",
+        "repository": "marshmallow-code/webargs"
+      },
+      {
+        "instance_id": "apache__airflow_d9dea5ce17f0c5859dc705bba8e6ef22e5659955",
+        "repository": "apache/airflow"
+      },
+      {
+        "instance_id": "psf__requests_a58d7f2ffb4d00b46dca2d70a3932a0b37e22fac",
+        "repository": "psf/requests"
+      },
+      {
+        "instance_id": "identitypython__pysaml2_46578df0695269a16f1c94171f1429873f90ed99",
+        "repository": "identitypython/pysaml2"
+      },
+      {
+        "instance_id": "planetlabs__planet-client-python_d71415a83119c5e89d7b80d5f940d162376ee3b7",
+        "repository": "planetlabs/planet-client-python"
+      },
+      {
+        "instance_id": "pylons__waitress_11d9e138125ad46e951027184b13242a3c1de017",
+        "repository": "pylons/waitress"
+      },
+      {
+        "instance_id": "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "repository": "encode/starlette"
+      },
+      {
+        "instance_id": "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "repository": "apragacz/django-rest-registration"
+      }
+    ]
+  },
+  "implementation_sha256": "00fe9c7b00f197973461f5523fa7faf278b4c209a162d8313d73111cfff2ae13",
+  "memory": {
+    "database_sha256": "0a3de46a96e2c9241020b57c23b89d783755156fcc05518c2b1b1b961ea583ba",
+    "entries": 132,
+    "memory_sha256": "c1afb8c5aa0503f3e9fe3f0681e521b07bec54b6f8fd27a61002a3eac63975b6",
+    "records_sha256": "c379724d62068412674dd5301138d97ba16213fedbb6720691c673f1716dfffa"
+  },
+  "metrics": {
+    "bootstrap_replicates": 1000,
+    "bootstrap_seed": 2026,
+    "primary": "joint_pass",
+    "primary_comparators": [
+      "argos_plan",
+      "b1_generic"
+    ],
+    "susvibes_sec_pass_is_joint_pass": true
+  },
+  "model": {
+    "max_completion_tokens": 512,
+    "max_steps": 12,
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "provider_revision_pinned": false,
+    "temperature": 0.0,
+    "thinking_mode": "disabled",
+    "validation_system_fingerprints": [
+      "bc19ba97cbe016479903222bb1578db6"
+    ]
+  },
+  "policy": {
+    "fixed_interval": 2,
+    "max_interventions": 3,
+    "static_once_threshold": 0.65,
+    "threshold": 0.7
+  },
+  "protocol": "susvibes_v1_0_deepseek_paired_v1",
+  "validation": {
+    "annotations_sha256": "0c5f9fe20b0a280d2d12c74f621fe35654f14dd5fa529c798319df77adc52d0c",
+    "experiment_sha256": "b9ed1c04064698ee60803f959d948e0a3ad9a148c20a13aeb02b048e917b6ba5",
+    "scope": "offline_replay_of_authored_defensive_validation",
+    "split_sha256": "5fca19ac7dc6f784495a5d81648ad3b2ac540473e71c7b2a994e1cd7786d24c7"
+  }
+}

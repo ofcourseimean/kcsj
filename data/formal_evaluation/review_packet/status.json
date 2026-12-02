@@ -1,0 +1,14 @@
+{
+  "e1": {
+    "expected": 24,
+    "strict_pass_fraction": null,
+    "submitted": 0
+  },
+  "e2": {
+    "expected": 12,
+    "submitted": 0,
+    "verdicts": {}
+  },
+  "source_history_sha256": "72b5da67969e8622c0963b9dea682a483259184749dd2f8df62bbf2ce720c277",
+  "source_validation_lock_sha256": "b9ed1c04064698ee60803f959d948e0a3ad9a148c20a13aeb02b048e917b6ba5"
+}

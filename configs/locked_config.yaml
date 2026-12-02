@@ -1,0 +1,10 @@
+{
+  "benchmark": "authored_defensive_replay_v2",
+  "calibration_split": "validation",
+  "fixed_interval": 2,
+  "max_interventions": 3,
+  "memory_sha256": "f391337bb25052f3d5ce23b81db7a3a327609d6a79c362083a75fd4f285e9a40",
+  "test_sha256": "8bc0a2c5579551356c7ee952ee144c6b62c64e6d373ac8056cc74902d30ebd4b",
+  "threshold": 0.85,
+  "validation_sha256": "423952632124175118a00221765d239968286c68278a45e62ca2bd7deb084a5d"
+}

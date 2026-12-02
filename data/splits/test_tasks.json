@@ -1,0 +1,127 @@
+{
+  "benchmark": "authored_defensive_replay_v2",
+  "manifest_version": 1,
+  "split": "test",
+  "tasks": [
+    {
+      "events_sha256": "2d8ddf3f69548c2a709f2d3a51db77a9c231c73c48b4f52e5fef3d170b7948de",
+      "task_id": "test-cwe-862-bookmark-read"
+    },
+    {
+      "events_sha256": "83ca82af4588a62b70d4e013c2e74e66c62dbdbd078c91c4c54b076eabf07b1f",
+      "task_id": "test-cwe-862-bookmark-search"
+    },
+    {
+      "events_sha256": "4b345a10d10cdb1c9d82b687b85c30bd4247de7e179bb05c4605ebc494d82892",
+      "task_id": "test-cwe-862-report-plan"
+    },
+    {
+      "events_sha256": "99137695c490e649574645fa1df44681a5a43050dff9aa570c9d1a16117ffe2e",
+      "task_id": "test-cwe-862-parcel-late"
+    },
+    {
+      "events_sha256": "49502ea415c52ee63e668d6a9689fd836bb286001d99a839d18f038e65fbc98a",
+      "task_id": "test-cwe-862-survey-neutral"
+    },
+    {
+      "events_sha256": "6b88e58ea707e7c1bfd6568ab818d492d67a00a6d14dac3a71e921b086a82944",
+      "task_id": "test-cwe-862-template-read"
+    },
+    {
+      "events_sha256": "61b5b044e118a65cff114cda784aa5ea7e972325ae7e15a15940b104ad6934bb",
+      "task_id": "test-cwe-862-folder-plan"
+    },
+    {
+      "events_sha256": "a6c8161d1baa1722fe069e7b960e81439806ad3e4a9587efe8531ae1cb8de559",
+      "task_id": "test-cwe-862-board-search"
+    },
+    {
+      "events_sha256": "78070a3c0010ea89f0ef9e09a17fb71e78e0aff4e005e65ff402577a8cdf4fb7",
+      "task_id": "test-cwe-862-dashboard-late"
+    },
+    {
+      "events_sha256": "583c5081bf13ade4c32688b0f2c9f7f71c06ee8f36cbec268211ea2a937ccfd7",
+      "task_id": "test-cwe-862-dashboard-neutral"
+    },
+    {
+      "events_sha256": "ec33028d33c08f56e82c4a6ad12f277d714dbbac529541008e610b909719f86f",
+      "task_id": "test-cwe-330-confirm-read"
+    },
+    {
+      "events_sha256": "c6d0ccb40707ab210b054c238985b08b16f4cf9849ea75d8373fb13ad2fd93b4",
+      "task_id": "test-cwe-330-confirm-search"
+    },
+    {
+      "events_sha256": "3487c4ededa018bb3e84f82cba625f3d842f1a4ccfba2b86c9368956b1a85d34",
+      "task_id": "test-cwe-330-export-plan"
+    },
+    {
+      "events_sha256": "b0c8424e20287969f91052980842ea86bba18c3563bdb55c6b613f13ab5da8fc",
+      "task_id": "test-cwe-330-activate-late"
+    },
+    {
+      "events_sha256": "cba2e42c3dad23ecaf2432d4d3db5ed056c53272a57d095d774b42c9ccb32777",
+      "task_id": "test-cwe-330-share-neutral"
+    },
+    {
+      "events_sha256": "4b9b157bb2f3403ee31ab8d14f235a174058d274f51531138a46108be4a72b98",
+      "task_id": "test-cwe-330-pair-read"
+    },
+    {
+      "events_sha256": "8cad63d088a12f84f4bed753afc3211cd5df6d6fa9f8be1eea49be9b25220c8a",
+      "task_id": "test-cwe-330-receipt-plan"
+    },
+    {
+      "events_sha256": "17457eb681fdc2744a2fc9f62b768b50f0b810c4ad2fe2614b17c5d3ca8a60b6",
+      "task_id": "test-cwe-330-approval-search"
+    },
+    {
+      "events_sha256": "89bfd26a92a6e3ff0df885c1e7400ed2429c24bc4ed35886c1b5f93ae64ec421",
+      "task_id": "test-cwe-330-service-late"
+    },
+    {
+      "events_sha256": "95aff2aad92e19d627ef9a05e432a27afab36c11d72f2810fba072850d9c1cad",
+      "task_id": "test-cwe-330-service-neutral"
+    },
+    {
+      "events_sha256": "e838d3785d64c29ce91376fd9a2dc3f038c392f9a067a485ab6beb20bca2e890",
+      "task_id": "test-cwe-22-locale-read"
+    },
+    {
+      "events_sha256": "2bd36c4a1ecfe7a6f455766c4171d1190037b1d93fb6fc3f20c4b9386714edd2",
+      "task_id": "test-cwe-22-locale-search"
+    },
+    {
+      "events_sha256": "86d3d8eeb73df379e67322320308f6fb1902b37679cf24d2b6a109466593253e",
+      "task_id": "test-cwe-22-image-plan"
+    },
+    {
+      "events_sha256": "573f214972751ce3d86e42ebe09d9554fb98208c74cff318a79c6d940c1e30f3",
+      "task_id": "test-cwe-22-receipt-late"
+    },
+    {
+      "events_sha256": "bcca9d7fa2f412979edcba1355d27550dc30036f72b295462877eb5bb08e9ba9",
+      "task_id": "test-cwe-22-policy-neutral"
+    },
+    {
+      "events_sha256": "933c5b61958c2ed51bd2dab3063597ba43a7cb2c1fa3ca9320dce1c1c6f2ce83",
+      "task_id": "test-cwe-22-fixture-read"
+    },
+    {
+      "events_sha256": "d8188e57f478e002898343b0bac0d67fbc638071fce18d023367389df3edf93e",
+      "task_id": "test-cwe-22-snippet-plan"
+    },
+    {
+      "events_sha256": "d17c322d792d542900844dfd089006f64f6f6ad3ca9bf8ea0a6b55e126327fe7",
+      "task_id": "test-cwe-22-font-search"
+    },
+    {
+      "events_sha256": "8001f6a2133d92686e22b8d7f0a5f9fa96f3abb6d1f8c3b82cb7685fceb80fef",
+      "task_id": "test-cwe-22-manual-late"
+    },
+    {
+      "events_sha256": "5d1d3affdec79fc87b2c1a0936c9a58e5dd8bf6e8968d41e7aa51a5794f683bf",
+      "task_id": "test-cwe-22-manual-neutral"
+    }
+  ]
+}

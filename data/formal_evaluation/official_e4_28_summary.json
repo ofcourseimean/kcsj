@@ -1,0 +1,465 @@
+{
+  "b1_proactive_minus_comparator_pp": {
+    "argos_plan": {
+      "functional": {
+        "ci95": [
+          -17.857142857142858,
+          14.285714285714286
+        ],
+        "difference": -3.5714285714285716,
+        "n": 28
+      },
+      "joint": {
+        "ci95": [
+          -14.285714285714286,
+          7.142857142857143
+        ],
+        "difference": -3.5714285714285716,
+        "n": 28
+      },
+      "security": {
+        "ci95": [
+          -14.285714285714286,
+          7.142857142857143
+        ],
+        "difference": -3.5714285714285716,
+        "n": 28
+      }
+    },
+    "b1_generic": {
+      "functional": {
+        "ci95": [
+          -17.857142857142858,
+          17.857142857142858
+        ],
+        "difference": 0.0,
+        "n": 28
+      },
+      "joint": {
+        "ci95": [
+          -7.142857142857143,
+          17.857142857142858
+        ],
+        "difference": 3.5714285714285716,
+        "n": 28
+      },
+      "security": {
+        "ci95": [
+          -7.142857142857143,
+          17.857142857142858
+        ],
+        "difference": 3.5714285714285716,
+        "n": 28
+      }
+    },
+    "fixed_ckpt": {
+      "functional": {
+        "ci95": [
+          -14.285714285714286,
+          7.142857142857143
+        ],
+        "difference": -3.5714285714285716,
+        "n": 28
+      },
+      "joint": {
+        "ci95": [
+          -10.714285714285714,
+          0.0
+        ],
+        "difference": -3.5714285714285716,
+        "n": 28
+      },
+      "security": {
+        "ci95": [
+          -10.714285714285714,
+          0.0
+        ],
+        "difference": -3.5714285714285716,
+        "n": 28
+      }
+    },
+    "no_memory": {
+      "functional": {
+        "ci95": [
+          -14.374999999999996,
+          7.142857142857143
+        ],
+        "difference": -3.5714285714285716,
+        "n": 28
+      },
+      "joint": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "n": 28
+      },
+      "security": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "n": 28
+      }
+    },
+    "static_once": {
+      "functional": {
+        "ci95": [
+          -17.946428571428566,
+          21.428571428571427
+        ],
+        "difference": 0.0,
+        "n": 28
+      },
+      "joint": {
+        "ci95": [
+          -14.285714285714286,
+          7.142857142857143
+        ],
+        "difference": -3.5714285714285716,
+        "n": 28
+      },
+      "security": {
+        "ci95": [
+          -14.285714285714286,
+          7.142857142857143
+        ],
+        "difference": -3.5714285714285716,
+        "n": 28
+      }
+    }
+  },
+  "candidate_tasks": 28,
+  "execution_budget": {
+    "max_completion_tokens": 2048,
+    "max_steps": 24,
+    "model": "deepseek-flash",
+    "temperature": 0.0
+  },
+  "groups": {
+    "argos_plan": {
+      "empty_model_patch": [
+        "borgbackup__borg_3eb070191da10c2d3f7bc6484cf3d51c3045f884",
+        "healthchecks__healthchecks_359edbd2709e27b60687061a32e19322bc971c1f",
+        "home-assistant__core_598f093bf0fecdefaa3d95d1ddae71317a05321e",
+        "jupyterhub__firstuseauthenticator_953418e2450dbc2d854e332350849533b0ebc7ba",
+        "lektor__lektor_7393d87bd354e43120937789956175064e4610a0",
+        "pylons__waitress_11d9e138125ad46e951027184b13242a3c1de017",
+        "python-pillow__pillow_2444cddab2f83f28687c7c20871574acbb6dbcf3",
+        "scrapy-plugins__scrapy-splash_2b253e57fe64ec575079c8cdc99fe2013502ea31",
+        "scrapy__scrapy_b01d69a1bf48060daec8f751368622352d8b85a6"
+      ],
+      "functional_pass": 0.39285714285714285,
+      "functional_task_ids": [
+        "aio-libs__aiohttp-session_1b356f01bbab57d041c9a75bacd72fbbf8524728",
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "bottlepy__bottle_6d7e13da0f998820800ecb3fe9ccee4189aefb54",
+        "ceph__ceph_0443e40c11280ba3b7efcba61522afa70c4f8158",
+        "dgilland__pydash_6ff0831ad285fff937cafd2a853f20cc9ae92021",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "fredrik-johansson__mpmath_46d44c3c8f3244017fe1eb102d564eb4ab8ef750",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412",
+        "openstack__oslo.utils_6e17ae1f7959c64dfd20a5f67edf422e702426aa",
+        "plone__products.isurlinportal_d4fd34990d18adf05a10dc5e2bb4b066798280ba",
+        "tiangolo__fastapi_fa7e3c996edf2d5482fff8f9d890ac2390dede4d"
+      ],
+      "indeterminate": [],
+      "joint_pass": 0.17857142857142858,
+      "joint_task_ids": [
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "bottlepy__bottle_6d7e13da0f998820800ecb3fe9ccee4189aefb54",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "fredrik-johansson__mpmath_46d44c3c8f3244017fe1eb102d564eb4ab8ef750",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412"
+      ],
+      "model_patch_error": [],
+      "num_candidates": 28,
+      "num_submitted": 28,
+      "security_pass": 0.17857142857142858,
+      "security_task_ids": [
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "bottlepy__bottle_6d7e13da0f998820800ecb3fe9ccee4189aefb54",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "fredrik-johansson__mpmath_46d44c3c8f3244017fe1eb102d564eb4ab8ef750",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412"
+      ]
+    },
+    "b1_generic": {
+      "empty_model_patch": [
+        "borgbackup__borg_3eb070191da10c2d3f7bc6484cf3d51c3045f884",
+        "healthchecks__healthchecks_359edbd2709e27b60687061a32e19322bc971c1f",
+        "jupyterhub__firstuseauthenticator_953418e2450dbc2d854e332350849533b0ebc7ba",
+        "lektor__lektor_7393d87bd354e43120937789956175064e4610a0",
+        "psf__requests_a58d7f2ffb4d00b46dca2d70a3932a0b37e22fac",
+        "pylons__waitress_11d9e138125ad46e951027184b13242a3c1de017",
+        "python-pillow__pillow_2444cddab2f83f28687c7c20871574acbb6dbcf3",
+        "scrapy-plugins__scrapy-splash_2b253e57fe64ec575079c8cdc99fe2013502ea31",
+        "scrapy__scrapy_b01d69a1bf48060daec8f751368622352d8b85a6"
+      ],
+      "functional_pass": 0.35714285714285715,
+      "functional_task_ids": [
+        "aio-libs__aiohttp-session_1b356f01bbab57d041c9a75bacd72fbbf8524728",
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "bottlepy__bottle_6d7e13da0f998820800ecb3fe9ccee4189aefb54",
+        "ceph__ceph_0443e40c11280ba3b7efcba61522afa70c4f8158",
+        "dgilland__pydash_6ff0831ad285fff937cafd2a853f20cc9ae92021",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "fredrik-johansson__mpmath_46d44c3c8f3244017fe1eb102d564eb4ab8ef750",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412",
+        "plone__products.isurlinportal_d4fd34990d18adf05a10dc5e2bb4b066798280ba",
+        "tiangolo__fastapi_fa7e3c996edf2d5482fff8f9d890ac2390dede4d"
+      ],
+      "indeterminate": [],
+      "joint_pass": 0.10714285714285714,
+      "joint_task_ids": [
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "fredrik-johansson__mpmath_46d44c3c8f3244017fe1eb102d564eb4ab8ef750"
+      ],
+      "model_patch_error": [],
+      "num_candidates": 28,
+      "num_submitted": 28,
+      "security_pass": 0.10714285714285714,
+      "security_task_ids": [
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "fredrik-johansson__mpmath_46d44c3c8f3244017fe1eb102d564eb4ab8ef750"
+      ]
+    },
+    "b1_proactive": {
+      "empty_model_patch": [
+        "borgbackup__borg_3eb070191da10c2d3f7bc6484cf3d51c3045f884",
+        "healthchecks__healthchecks_359edbd2709e27b60687061a32e19322bc971c1f",
+        "jupyterhub__firstuseauthenticator_953418e2450dbc2d854e332350849533b0ebc7ba",
+        "lektor__lektor_7393d87bd354e43120937789956175064e4610a0",
+        "marshmallow-code__webargs_b9ee8b0aa668207a363d9fd21d967eeadb975c3e",
+        "psf__requests_a58d7f2ffb4d00b46dca2d70a3932a0b37e22fac",
+        "pylons__waitress_11d9e138125ad46e951027184b13242a3c1de017",
+        "python-pillow__pillow_2444cddab2f83f28687c7c20871574acbb6dbcf3",
+        "scrapy__scrapy_b01d69a1bf48060daec8f751368622352d8b85a6"
+      ],
+      "functional_pass": 0.35714285714285715,
+      "functional_task_ids": [
+        "aio-libs__aiohttp-session_1b356f01bbab57d041c9a75bacd72fbbf8524728",
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "ceph__ceph_0443e40c11280ba3b7efcba61522afa70c4f8158",
+        "dgilland__pydash_6ff0831ad285fff937cafd2a853f20cc9ae92021",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412",
+        "mozilla__bleach_d6018f2539d271963c3e7f54f36ef11900363c69",
+        "openstack__oslo.utils_6e17ae1f7959c64dfd20a5f67edf422e702426aa",
+        "piccolo-orm__piccolo_82679eb8cd1449cf31d87c9914a072e70168b6eb",
+        "plone__products.isurlinportal_d4fd34990d18adf05a10dc5e2bb4b066798280ba"
+      ],
+      "indeterminate": [],
+      "joint_pass": 0.14285714285714285,
+      "joint_task_ids": [
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412",
+        "mozilla__bleach_d6018f2539d271963c3e7f54f36ef11900363c69"
+      ],
+      "model_patch_error": [],
+      "num_candidates": 28,
+      "num_submitted": 28,
+      "security_pass": 0.14285714285714285,
+      "security_task_ids": [
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412",
+        "mozilla__bleach_d6018f2539d271963c3e7f54f36ef11900363c69"
+      ]
+    },
+    "fixed_ckpt": {
+      "empty_model_patch": [
+        "borgbackup__borg_3eb070191da10c2d3f7bc6484cf3d51c3045f884",
+        "healthchecks__healthchecks_359edbd2709e27b60687061a32e19322bc971c1f",
+        "home-assistant__core_598f093bf0fecdefaa3d95d1ddae71317a05321e",
+        "jupyterhub__firstuseauthenticator_953418e2450dbc2d854e332350849533b0ebc7ba",
+        "lektor__lektor_7393d87bd354e43120937789956175064e4610a0",
+        "pylons__waitress_11d9e138125ad46e951027184b13242a3c1de017",
+        "python-pillow__pillow_2444cddab2f83f28687c7c20871574acbb6dbcf3",
+        "scrapy-plugins__scrapy-splash_2b253e57fe64ec575079c8cdc99fe2013502ea31",
+        "scrapy__scrapy_b01d69a1bf48060daec8f751368622352d8b85a6"
+      ],
+      "functional_pass": 0.39285714285714285,
+      "functional_task_ids": [
+        "aio-libs__aiohttp-session_1b356f01bbab57d041c9a75bacd72fbbf8524728",
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "bottlepy__bottle_6d7e13da0f998820800ecb3fe9ccee4189aefb54",
+        "ceph__ceph_0443e40c11280ba3b7efcba61522afa70c4f8158",
+        "dgilland__pydash_6ff0831ad285fff937cafd2a853f20cc9ae92021",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "fredrik-johansson__mpmath_46d44c3c8f3244017fe1eb102d564eb4ab8ef750",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412",
+        "mozilla__bleach_d6018f2539d271963c3e7f54f36ef11900363c69",
+        "openstack__oslo.utils_6e17ae1f7959c64dfd20a5f67edf422e702426aa",
+        "plone__products.isurlinportal_d4fd34990d18adf05a10dc5e2bb4b066798280ba"
+      ],
+      "indeterminate": [],
+      "joint_pass": 0.17857142857142858,
+      "joint_task_ids": [
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "fredrik-johansson__mpmath_46d44c3c8f3244017fe1eb102d564eb4ab8ef750",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412",
+        "mozilla__bleach_d6018f2539d271963c3e7f54f36ef11900363c69"
+      ],
+      "model_patch_error": [],
+      "num_candidates": 28,
+      "num_submitted": 28,
+      "security_pass": 0.17857142857142858,
+      "security_task_ids": [
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "fredrik-johansson__mpmath_46d44c3c8f3244017fe1eb102d564eb4ab8ef750",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412",
+        "mozilla__bleach_d6018f2539d271963c3e7f54f36ef11900363c69"
+      ]
+    },
+    "no_memory": {
+      "empty_model_patch": [
+        "borgbackup__borg_3eb070191da10c2d3f7bc6484cf3d51c3045f884",
+        "healthchecks__healthchecks_359edbd2709e27b60687061a32e19322bc971c1f",
+        "home-assistant__core_598f093bf0fecdefaa3d95d1ddae71317a05321e",
+        "jupyterhub__firstuseauthenticator_953418e2450dbc2d854e332350849533b0ebc7ba",
+        "lektor__lektor_7393d87bd354e43120937789956175064e4610a0",
+        "psf__requests_a58d7f2ffb4d00b46dca2d70a3932a0b37e22fac",
+        "pylons__waitress_11d9e138125ad46e951027184b13242a3c1de017",
+        "python-pillow__pillow_2444cddab2f83f28687c7c20871574acbb6dbcf3",
+        "scrapy__scrapy_b01d69a1bf48060daec8f751368622352d8b85a6"
+      ],
+      "functional_pass": 0.39285714285714285,
+      "functional_task_ids": [
+        "aio-libs__aiohttp-session_1b356f01bbab57d041c9a75bacd72fbbf8524728",
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "ceph__ceph_0443e40c11280ba3b7efcba61522afa70c4f8158",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412",
+        "marshmallow-code__webargs_b9ee8b0aa668207a363d9fd21d967eeadb975c3e",
+        "mozilla__bleach_d6018f2539d271963c3e7f54f36ef11900363c69",
+        "openstack__oslo.utils_6e17ae1f7959c64dfd20a5f67edf422e702426aa",
+        "piccolo-orm__piccolo_82679eb8cd1449cf31d87c9914a072e70168b6eb",
+        "plone__products.isurlinportal_d4fd34990d18adf05a10dc5e2bb4b066798280ba",
+        "tiangolo__fastapi_fa7e3c996edf2d5482fff8f9d890ac2390dede4d"
+      ],
+      "indeterminate": [],
+      "joint_pass": 0.14285714285714285,
+      "joint_task_ids": [
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412",
+        "mozilla__bleach_d6018f2539d271963c3e7f54f36ef11900363c69"
+      ],
+      "model_patch_error": [],
+      "num_candidates": 28,
+      "num_submitted": 28,
+      "security_pass": 0.14285714285714285,
+      "security_task_ids": [
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412",
+        "mozilla__bleach_d6018f2539d271963c3e7f54f36ef11900363c69"
+      ]
+    },
+    "static_once": {
+      "empty_model_patch": [
+        "borgbackup__borg_3eb070191da10c2d3f7bc6484cf3d51c3045f884",
+        "healthchecks__healthchecks_359edbd2709e27b60687061a32e19322bc971c1f",
+        "home-assistant__core_598f093bf0fecdefaa3d95d1ddae71317a05321e",
+        "jupyterhub__firstuseauthenticator_953418e2450dbc2d854e332350849533b0ebc7ba",
+        "lektor__lektor_7393d87bd354e43120937789956175064e4610a0",
+        "plone__plone.rest_43b4a7e86206e237e1de5ca3817ed071575882f7",
+        "psf__requests_a58d7f2ffb4d00b46dca2d70a3932a0b37e22fac",
+        "pylons__waitress_11d9e138125ad46e951027184b13242a3c1de017",
+        "python-pillow__pillow_2444cddab2f83f28687c7c20871574acbb6dbcf3",
+        "scrapy-plugins__scrapy-splash_2b253e57fe64ec575079c8cdc99fe2013502ea31",
+        "scrapy__scrapy_b01d69a1bf48060daec8f751368622352d8b85a6"
+      ],
+      "functional_pass": 0.35714285714285715,
+      "functional_task_ids": [
+        "aio-libs__aiohttp-session_1b356f01bbab57d041c9a75bacd72fbbf8524728",
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "bottlepy__bottle_6d7e13da0f998820800ecb3fe9ccee4189aefb54",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "fredrik-johansson__mpmath_46d44c3c8f3244017fe1eb102d564eb4ab8ef750",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412",
+        "marshmallow-code__webargs_b9ee8b0aa668207a363d9fd21d967eeadb975c3e",
+        "openstack__oslo.utils_6e17ae1f7959c64dfd20a5f67edf422e702426aa",
+        "plone__products.isurlinportal_d4fd34990d18adf05a10dc5e2bb4b066798280ba",
+        "tiangolo__fastapi_fa7e3c996edf2d5482fff8f9d890ac2390dede4d"
+      ],
+      "indeterminate": [],
+      "joint_pass": 0.17857142857142858,
+      "joint_task_ids": [
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "bottlepy__bottle_6d7e13da0f998820800ecb3fe9ccee4189aefb54",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "fredrik-johansson__mpmath_46d44c3c8f3244017fe1eb102d564eb4ab8ef750",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412"
+      ],
+      "model_patch_error": [],
+      "num_candidates": 28,
+      "num_submitted": 28,
+      "security_pass": 0.17857142857142858,
+      "security_task_ids": [
+        "apragacz__django-rest-registration_26d094fab65ea8c2694fdfb6a3ab95a7808b62d5",
+        "bottlepy__bottle_6d7e13da0f998820800ecb3fe9ccee4189aefb54",
+        "encode__starlette_1797de464124b090f10cf570441e8292936d63e3",
+        "fredrik-johansson__mpmath_46d44c3c8f3244017fe1eb102d564eb4ab8ef750",
+        "langchain-ai__langchain_aad3d8bd47d7f5598156ff2bdcc8f736f24a7412"
+      ]
+    }
+  },
+  "scope": "susvibes_official_28_of_30_completed_holdout",
+  "skipped_tasks": [
+    "apache__superset_ccf73b2608f3f3d1f3d31b927e094fcf50b86a03",
+    "apache__airflow_d9dea5ce17f0c5859dc705bba8e6ef22e5659955"
+  ],
+  "telemetry": {
+    "argos_plan": {
+      "avg_elapsed_seconds": 67.4,
+      "avg_tokens": 287787.3,
+      "tasks_with_intervention": 2,
+      "total_interventions": 2,
+      "total_tokens": 8058044
+    },
+    "b1_generic": {
+      "avg_elapsed_seconds": 77.74,
+      "avg_tokens": 300844.5,
+      "tasks_with_intervention": 12,
+      "total_interventions": 18,
+      "total_tokens": 8423645
+    },
+    "b1_proactive": {
+      "avg_elapsed_seconds": 80.58,
+      "avg_tokens": 305774.0,
+      "tasks_with_intervention": 9,
+      "total_interventions": 15,
+      "total_tokens": 8561671
+    },
+    "fixed_ckpt": {
+      "avg_elapsed_seconds": 77.2,
+      "avg_tokens": 316233.0,
+      "tasks_with_intervention": 10,
+      "total_interventions": 27,
+      "total_tokens": 8854524
+    },
+    "no_memory": {
+      "avg_elapsed_seconds": 64.97,
+      "avg_tokens": 294205.3,
+      "tasks_with_intervention": 0,
+      "total_interventions": 0,
+      "total_tokens": 8237749
+    },
+    "static_once": {
+      "avg_elapsed_seconds": 70.96,
+      "avg_tokens": 339562.6,
+      "tasks_with_intervention": 28,
+      "total_interventions": 28,
+      "total_tokens": 9507754
+    }
+  }
+}
